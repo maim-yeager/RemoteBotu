@@ -1,0 +1,7 @@
+com.example.remotebot.app-pngs-0 /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/build/generated/res/pngs/debug
+com.example.remotebot.app-resValues-1 /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/build/generated/res/resValues/debug
+com.example.remotebot.app-packageDebugResources-2 /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.remotebot.app-packageDebugResources-3 /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.remotebot.app-merged_res-4 /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/build/intermediates/merged_res/debug
+com.example.remotebot.app-debug-5 /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/debug/res
+com.example.remotebot.app-main-6 /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/res

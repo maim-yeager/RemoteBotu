@@ -1,0 +1,265 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.remotebot"
+4    android:versionCode="1"
+5    android:versionName="2.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:5:5-66
+11-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:6:5-78
+12-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:7:5-75
+13-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:7:22-73
+14    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+14-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:8:5-75
+14-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:8:22-73
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:9:5-76
+15-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:9:22-74
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+16-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:10:5-86
+16-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:10:22-84
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+17-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:11:5-93
+17-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:11:22-91
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+18-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:12:5-87
+18-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:12:22-85
+19    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+19-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:13:5-76
+19-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:13:22-74
+20    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+20-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:14:5-80
+20-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:14:22-78
+21    <uses-permission android:name="android.permission.WAKE_LOCK" />
+21-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:15:5-67
+21-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:15:22-65
+22    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+22-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:16:5-81
+22-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:16:22-79
+23    <uses-permission android:name="android.permission.VIBRATE" />
+23-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:17:5-65
+23-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:17:22-63
+24    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+24-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:18:5-19:46
+24-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:18:22-70
+25    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+25-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:20:5-77
+25-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:20:22-75
+26    <uses-permission android:name="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" />
+26-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:21:5-22:46
+26-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:21:22-90
+27    <uses-permission android:name="android.permission.READ_SMS" />
+27-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:24:5-66
+27-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:24:22-64
+28    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+28-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:25:5-69
+28-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:25:22-67
+29    <uses-permission android:name="android.permission.SEND_SMS" />
+29-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:26:5-66
+29-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:26:22-64
+30    <uses-permission android:name="android.permission.READ_CONTACTS" />
+30-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:27:5-71
+30-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:27:22-69
+31    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+31-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:28:5-71
+31-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:28:22-69
+32    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+32-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:29:5-74
+32-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:29:22-72
+33    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+33-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:30:5-78
+33-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:30:22-76
+34    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+34-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:31:5-80
+34-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:31:22-78
+35    <uses-permission android:name="android.permission.CAMERA" />
+35-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:32:5-64
+35-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:32:22-62
+36    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+36-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:33:5-70
+36-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:33:22-68
+37    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+37-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:35:5-79
+37-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:35:22-77
+38    <uses-permission
+38-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:36:5-37:37
+39        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+39-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:36:22-78
+40        android:maxSdkVersion="28" />
+40-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:37:9-35
+41    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+41-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:38:5-96
+41-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:38:22-73
+42    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+42-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:39:5-95
+42-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:39:22-72
+43    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+43-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:40:5-95
+43-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:40:22-72
+44    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+44-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:41:5-42:39
+44-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:41:22-79
+45    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+45-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:43:5-44:52
+45-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:43:22-74
+46    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+46-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:45:5-82
+46-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:45:22-80
+47
+48    <uses-feature
+48-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:47:5-84
+49        android:name="android.hardware.camera"
+49-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:47:19-57
+50        android:required="false" />
+50-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:47:58-82
+51
+52    <application
+52-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:49:5-122:19
+53        android:allowBackup="false"
+53-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:50:9-36
+54        android:debuggable="true"
+55        android:extractNativeLibs="false"
+56        android:label="@string/app_name"
+56-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:51:9-41
+57        android:theme="@style/AppTheme" >
+57-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:52:9-40
+58        <activity
+58-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:54:9-61:20
+59            android:name="com.example.remotebot.MainActivity"
+59-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:55:13-41
+60            android:exported="true" >
+60-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:56:13-36
+61            <intent-filter>
+61-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:57:13-60:29
+62                <action android:name="android.intent.action.MAIN" />
+62-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:58:17-68
+62-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:58:25-66
+63
+64                <category android:name="android.intent.category.LAUNCHER" />
+64-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:59:17-76
+64-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:59:27-74
+65            </intent-filter>
+66        </activity>
+67
+68        <service
+68-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:63:9-66:55
+69            android:name="com.example.remotebot.BotService"
+69-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:64:13-39
+70            android:exported="false"
+70-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:65:13-37
+71            android:foregroundServiceType="dataSync" />
+71-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:66:13-53
+72        <service
+72-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:68:9-71:62
+73            android:name="com.example.remotebot.ScreenRecorderService"
+73-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:69:13-50
+74            android:exported="false"
+74-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:70:13-37
+75            android:foregroundServiceType="mediaProjection" />
+75-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:71:13-60
+76        <service
+76-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:73:9-83:19
+77            android:name="com.example.remotebot.KeylogService"
+77-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:74:13-42
+78            android:exported="true"
+78-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:75:13-36
+79            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+79-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:76:13-79
+80            <intent-filter>
+80-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:77:13-79:29
+81                <action android:name="android.accessibilityservice.AccessibilityService" />
+81-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:78:17-91
+81-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:78:25-89
+82            </intent-filter>
+83
+84            <meta-data
+84-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:80:13-82:63
+85                android:name="android.accessibilityservice"
+85-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:81:17-60
+86                android:resource="@xml/accessibility_config" />
+86-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:82:17-61
+87        </service>
+88        <service
+88-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:85:9-92:19
+89            android:name="com.example.remotebot.NotificationListener"
+89-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:86:13-49
+90            android:exported="true"
+90-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:87:13-36
+91            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+91-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:88:13-87
+92            <intent-filter>
+92-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:89:13-91:29
+93                <action android:name="android.service.notification.NotificationListenerService" />
+93-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:90:17-98
+93-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:90:25-96
+94            </intent-filter>
+95        </service>
+96
+97        <receiver
+97-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:94:9-100:20
+98            android:name="com.example.remotebot.BootReceiver"
+98-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:94:19-47
+99            android:exported="true" >
+99-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:94:48-71
+100            <intent-filter>
+100-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:95:13-99:29
+101                <action android:name="android.intent.action.BOOT_COMPLETED" />
+101-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:96:17-78
+101-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:96:25-76
+102                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+102-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:97:17-81
+102-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:97:25-79
+103                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+103-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:98:17-83
+103-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:98:25-81
+104            </intent-filter>
+105        </receiver>
+106        <receiver
+106-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:102:9-109:20
+107            android:name="com.example.remotebot.SmsReceiver"
+107-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:103:13-40
+108            android:exported="true"
+108-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:104:13-36
+109            android:permission="android.permission.BROADCAST_SMS" >
+109-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:105:13-66
+110            <intent-filter android:priority="999" >
+110-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:106:13-108:29
+110-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:106:28-50
+111                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+111-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:107:17-81
+111-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:107:25-79
+112            </intent-filter>
+113        </receiver>
+114        <receiver
+114-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:111:9-121:20
+115            android:name="com.example.remotebot.AdminReceiver"
+115-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:112:13-42
+116            android:exported="true"
+116-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:113:13-36
+117            android:permission="android.permission.BIND_DEVICE_ADMIN" >
+117-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:114:13-70
+118            <meta-data
+118-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:115:13-117:55
+119                android:name="android.app.device_admin"
+119-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:116:17-56
+120                android:resource="@xml/device_admin" />
+120-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:117:17-53
+121
+122            <intent-filter>
+122-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:118:13-120:29
+123                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+123-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:119:17-81
+123-->/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:119:25-79
+124            </intent-filter>
+125        </receiver>
+126    </application>
+127
+128</manifest>

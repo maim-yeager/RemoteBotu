@@ -1,0 +1,315 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:2:1-123:12
+INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:2:1-123:12
+INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:2:1-123:12
+INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:2:1-123:12
+	package
+		INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:5:5-66
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:6:5-78
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:7:5-75
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:7:22-73
+uses-permission#android.permission.CHANGE_WIFI_STATE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:8:5-75
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:8:22-73
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:9:5-76
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:9:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:10:5-86
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:10:22-84
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:11:5-93
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:11:22-91
+uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:12:5-87
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:12:22-85
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:13:5-76
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:13:22-74
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:14:5-80
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:14:22-78
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:15:5-67
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:15:22-65
+uses-permission#android.permission.REQUEST_DELETE_PACKAGES
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:16:5-81
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:16:22-79
+uses-permission#android.permission.VIBRATE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:17:5-65
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:17:22-63
+uses-permission#android.permission.WRITE_SETTINGS
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:18:5-19:46
+	tools:ignore
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:19:9-44
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:18:22-70
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:20:5-77
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:20:22-75
+uses-permission#android.permission.BIND_NOTIFICATION_LISTENER_SERVICE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:21:5-22:46
+	tools:ignore
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:22:9-44
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:21:22-90
+uses-permission#android.permission.READ_SMS
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:24:5-66
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:24:22-64
+uses-permission#android.permission.RECEIVE_SMS
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:25:5-69
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:25:22-67
+uses-permission#android.permission.SEND_SMS
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:26:5-66
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:26:22-64
+uses-permission#android.permission.READ_CONTACTS
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:27:5-71
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:27:22-69
+uses-permission#android.permission.READ_CALL_LOG
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:28:5-71
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:28:22-69
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:29:5-74
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:29:22-72
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:30:5-78
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:30:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:31:5-80
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:31:22-78
+uses-permission#android.permission.CAMERA
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:32:5-64
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:32:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:33:5-70
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:33:22-68
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:35:5-79
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:35:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:36:5-37:37
+	android:maxSdkVersion
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:37:9-35
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:36:22-78
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:38:5-96
+	tools:targetApi
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:38:74-94
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:38:22-73
+uses-permission#android.permission.READ_MEDIA_VIDEO
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:39:5-95
+	tools:targetApi
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:39:73-93
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:39:22-72
+uses-permission#android.permission.READ_MEDIA_AUDIO
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:40:5-95
+	tools:targetApi
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:40:73-93
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:40:22-72
+uses-permission#android.permission.MANAGE_EXTERNAL_STORAGE
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:41:5-42:39
+	tools:ignore
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:42:9-37
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:41:22-79
+uses-permission#android.permission.QUERY_ALL_PACKAGES
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:43:5-44:52
+	tools:ignore
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:44:9-50
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:43:22-74
+uses-permission#android.permission.REQUEST_INSTALL_PACKAGES
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:45:5-82
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:45:22-80
+uses-feature#android.hardware.camera
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:47:5-84
+	android:required
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:47:58-82
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:47:19-57
+application
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:49:5-122:19
+INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:49:5-122:19
+	android:extractNativeLibs
+		INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml
+	android:label
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:51:9-41
+	android:allowBackup
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:50:9-36
+	android:theme
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:52:9-40
+activity#com.example.remotebot.MainActivity
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:54:9-61:20
+	android:exported
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:56:13-36
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:55:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:57:13-60:29
+action#android.intent.action.MAIN
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:58:17-68
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:58:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:59:17-76
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:59:27-74
+service#com.example.remotebot.BotService
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:63:9-66:55
+	android:exported
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:65:13-37
+	android:foregroundServiceType
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:66:13-53
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:64:13-39
+service#com.example.remotebot.ScreenRecorderService
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:68:9-71:62
+	android:exported
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:70:13-37
+	android:foregroundServiceType
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:71:13-60
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:69:13-50
+service#com.example.remotebot.KeylogService
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:73:9-83:19
+	android:exported
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:75:13-36
+	android:permission
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:76:13-79
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:74:13-42
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:77:13-79:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:78:17-91
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:78:25-89
+meta-data#android.accessibilityservice
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:80:13-82:63
+	android:resource
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:82:17-61
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:81:17-60
+service#com.example.remotebot.NotificationListener
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:85:9-92:19
+	android:exported
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:87:13-36
+	android:permission
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:88:13-87
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:86:13-49
+intent-filter#action:name:android.service.notification.NotificationListenerService
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:89:13-91:29
+action#android.service.notification.NotificationListenerService
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:90:17-98
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:90:25-96
+receiver#com.example.remotebot.BootReceiver
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:94:9-100:20
+	android:exported
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:94:48-71
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:94:19-47
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED+action:name:android.intent.action.QUICKBOOT_POWERON
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:95:13-99:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:96:17-78
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:96:25-76
+action#android.intent.action.QUICKBOOT_POWERON
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:97:17-81
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:97:25-79
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:98:17-83
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:98:25-81
+receiver#com.example.remotebot.SmsReceiver
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:102:9-109:20
+	android:exported
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:104:13-36
+	android:permission
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:105:13-66
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:103:13-40
+intent-filter#action:name:android.provider.Telephony.SMS_RECEIVED
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:106:13-108:29
+	android:priority
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:106:28-50
+action#android.provider.Telephony.SMS_RECEIVED
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:107:17-81
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:107:25-79
+receiver#com.example.remotebot.AdminReceiver
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:111:9-121:20
+	android:exported
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:113:13-36
+	android:permission
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:114:13-70
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:112:13-42
+meta-data#android.app.device_admin
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:115:13-117:55
+	android:resource
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:117:17-53
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:116:17-56
+intent-filter#action:name:android.app.action.DEVICE_ADMIN_ENABLED
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:118:13-120:29
+action#android.app.action.DEVICE_ADMIN_ENABLED
+ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml:119:25-79
+uses-sdk
+INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml
+INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/AndroidManifest.xml

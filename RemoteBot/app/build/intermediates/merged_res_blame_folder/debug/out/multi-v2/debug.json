@@ -1,0 +1,69 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.remotebot.app-merged_res-4:/values-night-v8_values-night-v8.arsc.flat",
+            "map": [
+                {
+                    "source": "/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/res/values-night/themes.xml",
+                    "from": {
+                        "startLines": "4,1",
+                        "startColumns": "2,2",
+                        "startOffsets": "150,61",
+                        "endLines": "4,2",
+                        "endColumns": "50,10",
+                        "endOffsets": "198,146"
+                    },
+                    "to": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,107",
+                        "endLines": "2,4",
+                        "endColumns": "51,10",
+                        "endOffsets": "102,192"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.example.remotebot.app-merged_res-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "46",
+                        "endOffsets": "58"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "46",
+                        "endOffsets": "97"
+                    }
+                },
+                {
+                    "source": "/storage/emulated/0/AndroidIDEProjects/RemoteBot/app/src/main/res/values/themes.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "248"
+                    },
+                    "to": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "102",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "334"
+                    }
+                }
+            ]
+        }
+    ]
+}
